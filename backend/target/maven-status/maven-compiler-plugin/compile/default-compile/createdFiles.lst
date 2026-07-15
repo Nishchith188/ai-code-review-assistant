@@ -1,0 +1,9 @@
+com\codereview\dto\ReviewDTO$ReviewRequest.class
+com\codereview\CodeReviewApplication.class
+com\codereview\controller\ReviewController.class
+com\codereview\dto\ReviewDTO$ReviewResponse.class
+com\codereview\dto\ReviewDTO$FileChange.class
+com\codereview\service\AiReviewService.class
+com\codereview\service\GitHubService$PrIdentifier.class
+com\codereview\dto\ReviewDTO.class
+com\codereview\service\GitHubService.class

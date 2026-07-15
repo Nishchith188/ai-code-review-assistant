@@ -1,0 +1,15 @@
+# Java / Maven
+backend/target/
+*.class
+
+# Node
+frontend/node_modules/
+frontend/build/
+
+# Env files
+.env
+frontend/.env
+
+# OS
+.DS_Store
+Thumbs.db
